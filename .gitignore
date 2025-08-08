@@ -1,0 +1,39 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# 🔒 Configurações sensíveis de email
+email_config.py
+email_config_local.py
+
+# Arquivos de controle do sistema
+last_email_sent.txt
+monitoring_history.json
+monitor.log
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos temporários
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Arquivos de backup
+*.bak
+*.backup

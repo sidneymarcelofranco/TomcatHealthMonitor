@@ -1,0 +1,22 @@
+[project]
+name = "tomcat-monitoring"
+version = "0.1.0"
+description = "Sistema completo de monitoramento e checklist de saúde para Apache Tomcat"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "requests>=2.32.4",
+    "psutil>=5.9.0",
+    "smtplib2>=0.2.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=22.0.0",
+    "flake8>=5.0.0",
+]
+
+email = [
+    "email-validator>=2.0.0",
+]
